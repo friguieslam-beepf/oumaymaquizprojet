@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Interactif</title>
+<link rel="stylesheet" href="style.css">
+<script src="scripte.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Quiz Interactif</h1>
+    <p>Testez vos connaissances !</p>
+</header>
+
+<main>
+
+<section id="start-screen">
+    <h2>Bienvenue au Quiz</h2>
+    <p>Êtes-vous prêt à relever le défi ?</p>
+    <button id="start-btn">Commencer</button>
+</section>
+
+<section id="quiz-screen" hidden>
+    <p id="question-number"></p>
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+    <p id="timer">Temps : 15 secondes</p>
+    <button id="next-btn" disabled>Question suivante</button>
+</section>
+
+<section id="result-screen" hidden>
+    <h2>Résultat final</h2>
+    <p id="score"></p>
+    <button id="restart-btn">Recommencer</button>
+</section>
+
+</main>
